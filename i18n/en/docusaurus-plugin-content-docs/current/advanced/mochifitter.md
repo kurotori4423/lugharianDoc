@@ -7,9 +7,9 @@ slug: /mochifitter
 
 With [Mochifitter](https://yamirin.booth.pm/items/7657840) and the Lugharian profile, you can dress Lugharian in outfits made for other avatars.
 
-:::info The v2.0 profile is not released yet
+:::info
 
-This page describes profile v1.0 for v2.0, which is being prepared for release. You cannot get it yet, and the steps may change before release.
+This page describes profile v1.0 for v2.0. You can get it on BOOTH: [Mochifitter profile for Lugharian](https://kurotori.booth.pm/items/7937127).
 
 Do not use the v0.1 or v0.2 profile with the v2.0 body. If you use v1.7 or earlier, see the [steps for v1.7 and earlier](../v1/mochifitter.md).
 
@@ -29,7 +29,7 @@ Both work with Wolf and BigCat. They do not support the v1.7 or earlier body.
 ## Requirements
 
 - Mochifitter ver.77 (the version we tested)
-- Lugharian profile v1.0
+- [Lugharian profile](https://kurotori.booth.pm/items/7937127) v1.0
 - The outfit you want to use, and the packages it needs (such as lilToon and Modular Avatar)
 - To dress Lugharian: the Lugharian v2.0 base product (Wolf or BigCat), and the reverse conversion profile for the avatar the outfit was made for
 
