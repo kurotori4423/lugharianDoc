@@ -8,19 +8,19 @@ export const v2Released = {
   /** ルーガン族 - Lugharian -（Wolf） */
   wolf: true,
   /** ～ルーガン族～大型ネコ科エディション（BigCat） */
-  bigcat: false,
+  bigcat: true,
   /** スポーツウェアセット */
-  sportswear: false,
+  sportswear: true,
   /** ビキニ水着 */
-  bikini: false,
+  bikini: true,
   /** 甚平 */
-  jinbei: false,
+  jinbei: true,
   /** ハーネス＋ジョックストラップ */
-  harness: false,
+  harness: true,
   /** 逆バニー */
-  reverseBunny: false,
+  reverseBunny: true,
   /** NSFWパーツセット */
-  nsfw: false,
+  nsfw: true,
 };
 
 export type ProductId = keyof typeof v2Released;
