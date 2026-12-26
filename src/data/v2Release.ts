@@ -19,13 +19,15 @@ export const v2Released = {
   harness: true,
   /** 逆バニー */
   reverseBunny: true,
+  /** ビジネススーツセット */
+  businessSuit: false,
   /** NSFWパーツセット */
   nsfw: true,
 };
 
 export type ProductId = keyof typeof v2Released;
 
-const outfits: ProductId[] = ['sportswear', 'bikini', 'jinbei', 'harness', 'reverseBunny'];
+const outfits: ProductId[] = ['sportswear', 'bikini', 'jinbei', 'harness', 'reverseBunny', 'businessSuit'];
 
 /** 案内文の出し分けに使う、商品のまとまり。 */
 export const productGroups = {

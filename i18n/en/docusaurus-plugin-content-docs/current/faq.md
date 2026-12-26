@@ -16,7 +16,7 @@ To use outfits sold separately, import their v2.0 UnityPackages.
 
 :::info Outfits sold separately
 
-The v2.0 versions of some outfits are still in preparation. Until they are released, you can use the default outfit and fundoshi included with the base products. See the [Product List](products/list.md) for their status.
+The v2.0 versions of some outfits are still in preparation. See the [Product List](products/list.md) for their status.
 
 :::
 

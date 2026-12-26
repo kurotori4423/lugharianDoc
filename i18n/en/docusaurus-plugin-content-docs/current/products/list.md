@@ -24,6 +24,7 @@ You need one of the base products to use these. The v2.0 versions work with both
 |[Jinbei](https://kurotori.booth.pm/items/7093986)|Ready|Ready|<V2Status of="jinbei" />|
 |[Harness + Jockstrap](https://kurotori.booth.pm/items/6978953)|Ready|Ready|<V2Status of="harness" />|
 |[Reverse Bunny](https://kurotori.booth.pm/items/6565099)|Ready|Ready|<V2Status of="reverseBunny" />|
+|[Business Suit Set](https://kurotori.booth.pm/items/8840907)|<V2Released of="businessSuit">Ready</V2Released><V2Pending of="businessSuit">In preparation</V2Pending>|<V2Released of="businessSuit">Ready</V2Released><V2Pending of="businessSuit">In preparation</V2Pending>|<V2Status of="businessSuit" />|
 |[NSFW Parts Set](https://kurotori.booth.pm/items/6448425) ([guide](nsfw.md))|Ready|Ready (gimmicks are being checked)|<V2Status of="nsfw" />|
 
 :::info Use the v2.0 ZIP
