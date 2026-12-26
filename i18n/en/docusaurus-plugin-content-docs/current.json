@@ -3,28 +3,52 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.tutorialSidebar.category.カスタマイズ": {
-    "message": "Customization",
-    "description": "The label for category カスタマイズ in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.高度な改変": {
+    "message": "Advanced Customization",
+    "description": "The label for category 高度な改変 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.カスタマイズ.link.generated-index.description": {
-    "message": "Learn how to customize Lugharian avatars",
-    "description": "The generated-index page description for category カスタマイズ in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.高度な改変.link.generated-index.description": {
+    "message": "Customization with extra textures, Modular Avatar, and more.",
+    "description": "The generated-index page description for category 高度な改変 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.クリエイター向け情報": {
-    "message": "For Creators",
-    "description": "The label for category クリエイター向け情報 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.Advanced Customization": {
+    "message": "Advanced Customization",
+    "description": "The label for category Advanced Customization in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.クリエイター向け情報.link.generated-index.description": {
-    "message": "How to create Lugharian-compatible outfits and preset addons",
-    "description": "The generated-index page description for category クリエイター向け情報 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.Advanced Customization.link.generated-index.description": {
+    "message": "Customization with extra textures, Modular Avatar, and more.",
+    "description": "The generated-index page description for category Advanced Customization in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.対応パーツごとの説明": {
-    "message": "Compatible Parts Guides",
-    "description": "The label for category 対応パーツごとの説明 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.商品解説": {
+    "message": "Product Guides",
+    "description": "The label for category 商品解説 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.対応パーツごとの説明.link.generated-index.description": {
-    "message": "Guides for Lugharian-compatible outfits, parts, and preset add-ons",
-    "description": "The generated-index page description for category 対応パーツごとの説明 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.商品解説.link.generated-index.description": {
+    "message": "Details for each Lugharian product.",
+    "description": "The generated-index page description for category 商品解説 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Product Guides": {
+    "message": "Product Guides",
+    "description": "The label for category Product Guides in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Product Guides.link.generated-index.description": {
+    "message": "Details for each Lugharian product.",
+    "description": "The generated-index page description for category Product Guides in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7以前の情報": {
+    "message": "v1.7 and Earlier",
+    "description": "The label for category v1.7以前の情報 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7以前の情報.link.generated-index.description": {
+    "message": "Documentation for v1.7 and earlier. The steps differ from v2.0.",
+    "description": "The generated-index page description for category v1.7以前の情報 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7 and Earlier": {
+    "message": "v1.7 and Earlier",
+    "description": "The label for category v1.7 and Earlier in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7 and Earlier.link.generated-index.description": {
+    "message": "Documentation for v1.7 and earlier. The steps differ from v2.0.",
+    "description": "The generated-index page description for category v1.7 and Earlier in sidebar tutorialSidebar"
   }
 }

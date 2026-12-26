@@ -3,20 +3,28 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.tutorialSidebar.category.カスタマイズ": {
-    "message": "カスタマイズ",
-    "description": "The label for category カスタマイズ in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.高度な改変": {
+    "message": "高度な改変",
+    "description": "The label for category 高度な改変 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.カスタマイズ.link.generated-index.description": {
-    "message": "ルーガン族のカスタマイズ方法を学ぶ",
-    "description": "The generated-index page description for category カスタマイズ in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.高度な改変.link.generated-index.description": {
+    "message": "追加テクスチャやModular Avatarを使った改変の方法です。",
+    "description": "The generated-index page description for category 高度な改変 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.クリエイター向け情報": {
-    "message": "クリエイター向け情報",
-    "description": "The label for category クリエイター向け情報 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.商品解説": {
+    "message": "商品解説",
+    "description": "The label for category 商品解説 in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.クリエイター向け情報.link.generated-index.description": {
-    "message": "ルーガン族対応衣装や、プリセットアドオンの作り方",
-    "description": "The generated-index page description for category クリエイター向け情報 in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.商品解説.link.generated-index.description": {
+    "message": "ルーガン族の商品ごとの説明です。",
+    "description": "The generated-index page description for category 商品解説 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7以前の情報": {
+    "message": "v1.7以前の情報",
+    "description": "The label for category v1.7以前の情報 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.v1.7以前の情報.link.generated-index.description": {
+    "message": "v1.7以前をお使いの方向けのドキュメントです。v2.0の手順とは異なります。",
+    "description": "The generated-index page description for category v1.7以前の情報 in sidebar tutorialSidebar"
   }
 }

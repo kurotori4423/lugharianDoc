@@ -2,127 +2,48 @@
 sidebar_position: 1
 ---
 
-# 使い方
+# ルーガン族アバターとは
 
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+**自分だけのルーガン族を作り出せ！**
 
-export const VersionInfo = () => {
-  const {siteConfig} = useDocusaurusContext();
-  return <span>{siteConfig.customFields.version}</span>;
-};
+ルーガン族アバターは、自由にカスタムできるVRM・VRChat向け獣人アバターを作成するシステムです！
 
-VCCを使用してアバター用のUnityプロジェクトの作成まで完了している想定です。
+Photoshopなしで色改変ができ、Unityも不要です！（VRChatへアップロードするときはUnityを使います）
 
-## 動画チュートリアル v1.5以前
+まるでゲームのキャラクタークリエイト機能のように、自分だけのルーガン族キャラクターを作れます。
 
-**v1.6より開くシーンが変わっています。ご注意ください。**
+![ジェネレーターアプリの画面](img/v2/app-overview.png)
 
-`Avatar` -> `Lugharian_WolfBase_Setup`または`Lugharian_BigCatBase_Setup`など。
+## できること
 
-<iframe 
-  width="560" 
-  height="315" 
-  src="https://www.youtube.com/embed/d0EHjJmXfDI" 
-  title="YouTube video player" 
-  frameborder="0" 
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-  allowfullscreen
-></iframe>
+- 体の模様や色、体型、髪型、衣装を、専用のジェネレーターアプリで選んで調整できます。
+- 作ったキャラクターを、VRM対応アプリで使えるVRMファイルとして書き出せます。
+- 同じキャラクターを、Unityの組み立てツールでVRChat用のアバターにできます。
 
-## lilToonシェーダーのインポート
+## ベースの種類
 
-<span className="large-text">[lilToon](https://lilxyzw.github.io/lilToon/)</span>
-
-上記のサイトを参考にlilToonをプロジェクトにインポートします。
-
-## Modular Avatarの導入
-
-<span className="large-text">[Modular Avatar](https://modular-avatar.nadena.dev/)</span>
-
-上記のサイトを参考にModularAvatarをインポートします。
-
-## 本パッケージのインポート
-
-Lugharian_v<VersionInfo />.unitypackageをUnityにドラッグアンドドロップでインポートします。
-
-## アバタークリエイト機能を起動する
-
-Lugharianフォルダ以下の~~Avatarシーン~~ v1.6以降は`Lugharian_[任意のベース名]_Setup`シーンを開きます。
-
-![シーンを開く画面](img/image5.png)
-
-シーンが開いたらPlayボタンを押します。
-
-![Playボタン](img/image6.png)
-
-シーンが実行されるとゲームビューが切り替わり、アバタークリエイトシステムが起動します。
-
-## キャラクターをカスタマイズする
-
-起動すると以下のような画面になります。ゲームビュー内の`Select Creator`ボタンを押すと、キャラクターのパラメーターが表示されます。
-
-![Select Creatorボタン](img/image1.png)
-
-:::info
-
-`Select Creator`が表示されない場合
-GameViewのこのスライダーを1倍にしてください。
-
-![スケールスライダー](img/image9.png)
-
-:::
-
-## 項目の説明
-
-![設定項目](img/image2.png)
-
-|項目名|説明|
+|ベース|BOOTHの商品ページ|
 |---|---|
-|Save Folder|カスタムしたアバターの保存先フォルダ。「Assets」から始まるパスで指定してください。存在しないフォルダーは自動で作成されます。|
-|Load SaveData|アバターの編集情報をファイルからロードします。|
-|Export SaveData|アバターの編集情報をファイルにエクスポートします。|
-|Export Avatar|現在の設定でアバターをエクスポートします。|
+|Wolf（オオカミ）|[ルーガン族 - Lugharian -](https://kurotori.booth.pm/items/6443906)|
+|BigCat（大型ネコ科）|[～ルーガン族～大型ネコ科エディション](https://kurotori.booth.pm/items/7923559)|
 
-### それ以下の項目
+v2.0では、どちらの商品にもジェネレーターアプリとUnity用のパッケージが入っています。追加の衣装やパーツは[商品一覧](products/list.md)をご覧ください。
 
-以下の項目はアバターのカスタマイズパラメータです。スライダーやカラーを選択して自分好みにカスタマイズしましょう。
+<V2Pending of="bigcat">
 
-## 出力されたアバターをアップロードする
-`Export Avatar`ボタンを押すと、指定されたフォルダに`ExportAvatar`というプレハブが生成されます。
+:::info BigCatのv2.0対応版は準備中です
 
-![プレハブの表示](img/image3.png)
-
-**新しいシーン**を作成し、`ExportAvatar`をシーンに配置します。
-
-:::info
-
-Avatarシーンで操作すると不具合が発生することがあるため別のシーンでアップロードがおすすめです。
+現在公開しているのはv1.7以前用のデータです。使い方は[v1.7以前の使い方](v1/usage.mdx)をご覧ください。
 
 :::
 
-新しいシーンは、`File`>`New Scene`で作成できます。
+</V2Pending>
 
-![新しいシーン](img/image4.png)
+- [BOOTHショップ](https://kurotori.booth.pm/)
+- [Webブラウザで試せるデモ](https://lugharian-generator-demo.kurotori4423.dev/)
 
-テンプレートは`Basic(Built-in)`を選択し`Create`を押します。
+## はじめる
 
-![シーンのテンプレート](img/image7.png)
+購入された方は[使い方](usage.mdx)へ進んでください。アプリの準備からVRChatへのアップロードまでを順番に説明しています。
 
-シーンにアバターを配置して、いつもの手順でアップロードできます。
-
-:::tip
-
-アバターをエクスポートするとエクスポートした先のフォルダに`save.json`が作られ、次にクリエイト機能を実行したときに`Load SaveData`で前回の編集内容を復元できます。
-
-:::
-
-## アバターをPublic化したいときは？
-
-本アバターは以下の条件でVRChatにアップロードしたアバターをPublic化できます。
-
-- 同梱されているショップ情報ギミックを追加する
-- Public化するアバターのBlueprintIDを作者（@kurotori4423）に連絡する。
-
-ショップ情報ギミックは`Lugharian`フォルダ以下の`OpenShopInfo`というプレハブがあるのでこちらをアップロードするアバターに追加します。
-
-![OpenShopInfoの導入](img/image10.png)
+v1.7以前をお使いの方は[v1.7以前からv2.0への移行](v1/migrate.md)をご覧ください。

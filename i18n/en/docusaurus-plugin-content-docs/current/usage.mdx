@@ -1,0 +1,243 @@
+---
+sidebar_position: 2
+---
+
+# Usage Guide
+
+This is the first guide to read after purchasing Lugharian. It covers v2.0. If you use v1.7 or earlier, see the [Usage Guide (v1.7 and Earlier)](v1/usage.mdx).
+
+1. Create your character in the generator app
+2. Export the VRM and the save data
+3. Assemble the avatar in Unity and upload it to VRChat
+
+If you only use VRM apps, you are done after step 2. You don't need Unity.
+
+<V2Pending of="bigcat">
+
+:::warning If you use BigCat (Big Cat Edition)
+
+The v2.0 version of BigCat is in preparation. The data available now is for v1.7 or earlier, so see the [Usage Guide (v1.7 and Earlier)](v1/usage.mdx).
+
+:::
+
+</V2Pending>
+
+:::info VRM and save data
+
+- **VRM (`.vrm`)**: The file to use in VRM-compatible apps.
+- **Save data (`.json`)**: The file to load in Unity when assembling a VRChat avatar. You also use it to continue editing in the app.
+
+VRChat avatars are made from the save data, not from the VRM.
+
+:::
+
+## 1. Create Your Character in the Generator App
+
+### Installing the App
+
+The generator app (VRM Avatar Creator Generator) is in the v2.0 ZIP of the Lugharian base products (Wolf and BigCat) purchased on BOOTH. It runs on Windows 10 / 11 (64-bit).
+
+1. Extract everything from the downloaded ZIP.
+2. Put the `VRM Avatar Creator Generator-<version>` folder anywhere you like.
+3. Run `VRM Avatar Creator Generator-<version>-portable.exe` in the folder.
+
+No installation is required. Keep the `Assets` folder and `creator-default-assets.json` next to the exe.
+
+:::warning If Windows SmartScreen appears
+
+Make sure the file came from the ZIP you purchased on BOOTH, then follow the Windows prompts to run it.
+
+:::
+
+When the app starts, the base you purchased and its standard parts are already loaded.
+
+![The app after startup](img/v2/app-overview.png)
+
+|Area|Contents|
+|---|---|
+|Left|The library, where you choose bases and parts.|
+|Center|The 3D preview. Drag with the left button to rotate, use the wheel to zoom, and drag with the right button to move.|
+|Right|Tabs for parameters, textures, and expressions.|
+|Top|Motion, loading and saving your customization, and VRM export.|
+
+### Importing Bases and Parts into the Library
+
+Bases and parts imported into the library are kept in the app, so you can choose them from the list next time.
+
+1. In **Library** on the left, press **Import folder**.
+2. Choose the `Assets` folder inside the app folder.
+3. Choose a base from the **Bases** list.
+4. Check the parts you want in **Parts for this base**. Uncheck a part to remove it.
+
+If you have both Wolf and BigCat, import the `Assets` folder of each to switch between them in one app.
+
+To use outfits and parts sold separately, extract the v2.0 ZIP of each product and also import its `AppParts` folder with **Import folder**. See the [Product List](products/list.md) for which v2.0 versions are available.
+
+:::tip
+
+You can also import `.vrmacbase` (base) and `.vrmacpart` (part) files with **Import files**, or by dragging and dropping them onto the library.
+
+If a part cannot be used, for example because it overlaps another part, the reason is shown in the list.
+
+:::
+
+### Customizing Your Character
+
+Adjust the appearance in the **Parameters** tab on the right. Changes appear in the preview immediately.
+
+|Control|What it does|
+|---|---|
+|Drop-down list|Choose a type, such as body markings or a hairstyle|
+|Color button|Choose a color|
+|Slider|Change an amount, such as body shape|
+|Checkbox|Show or hide items such as fur and clothing|
+
+The items are grouped by base and part. **Reset all** returns every item to its initial value.
+
+### Checking Movement
+
+#### Motion
+
+Choose a motion from **Motion** at the top of the screen to move the character. Four motions are included: idle (`01_立ち_Idle`), walk (`02_歩き_Walk`), jog (`03_走り_Jog`), and dance (`04_ダンス_Dance`). Use it to check how outfits and body shapes look in motion. The button next to it stops and plays the motion. Choose **None** to return to the original pose.
+
+![Checking a motion](img/v2/app-motion.png)
+
+To use your own VRMA files, put them in `Assets/VRMA` in the app folder and restart the app.
+
+The bundled motions are from "Universal Animation Library" by [Quaternius](https://quaternius.com/) (CC0 1.0), converted to VRMA format.
+
+#### Expressions
+
+Move the sliders in the **Expressions** tab on the right to check facial expressions. These values are for preview only and are not included in the VRM or the save data.
+
+![Checking expressions](img/v2/app-expression.png)
+
+## 2. Export the VRM and the Save Data
+
+### Saving the Save Data
+
+Press **Save** under Customization at the top of the screen to save the save data (`.json`). You need this file to make a VRChat avatar.
+
+To continue editing later, open the file with **Load**. Before loading it, load the same base and parts you used when saving.
+
+:::warning
+
+Unsaved changes are lost when you close the app.
+
+:::
+
+### Exporting the VRM
+
+1. Press **Export VRM** at the top of the screen.
+2. Enter **Name** and **Authors**. Both are required and are shown in VRM-compatible apps.
+3. If you like, press the camera button to capture a thumbnail.
+4. Check **Export contents** and the usage permissions, then press **Download VRM**.
+
+The file name is filled in with the **Name** you entered.
+
+![The VRM export screen](img/v2/app-export.png)
+
+You can normally leave the optimization settings as they are. If the face does not move in Warudo, turn on **Support Warudo face tracking** and export again.
+
+## 3. Make a VRChat Avatar in Unity
+
+### Creating a Unity Project
+
+Create a new Unity project for avatars with [VRChat Creator Companion (VCC)](https://vcc.docs.vrchat.com/).
+
+:::warning
+
+Create a new project instead of using one that contains Lugharian v1.7 or earlier. Importing v2.0 over it causes compile errors.
+
+:::
+
+### Installing the Required Assets
+
+Add the following to the project in this order.
+
+1. [lilToon](https://lilxyzw.github.io/lilToon/)
+2. [Modular Avatar](https://modular-avatar.nadena.dev/)
+3. The Lugharian UnityPackage (the `.unitypackage` in the ZIP)
+4. The UnityPackages of any outfits and parts sold separately that you use
+
+See each site for how to install 1 and 2. Import 3 and 4 by dragging and dropping them into Unity.
+
+The project needs every base, outfit, and part used in the save data.
+
+<details>
+<summary>Production environment</summary>
+
+The package was exported in the following environment. These are not minimum requirements.
+
+- Unity 2022.3.22f1
+- VRChat SDK 3.10.7
+- lilToon 2.4.1
+- Modular Avatar 1.17.1
+
+</details>
+
+### Creating the Avatar with the Assembly Tool
+
+The window is in Japanese.
+
+1. In Unity, open `Tools` > `Avatar Assembly` > `セーブデータから組み立て` (Assemble from save data).
+2. Press the `選択` (Select) button next to **セーブデータ** (Save data) and choose the `.json` you saved in the app.
+3. Enter the avatar name in **出力名** (Output name).
+4. Press the `組み立てる` (Assemble) button.
+
+![The assembly tool](img/v2/assembly.png)
+
+When it finishes, a folder with the output name is created in the output folder, and the avatar prefab is saved in it.
+
+|Item Name|Description|
+|---|---|
+|セーブデータ (Save data)|The save data from the app.|
+|出力名 (Output name)|The name of the avatar to create. If it is empty when you choose the save data, the file name is filled in.|
+|出力先フォルダ (Output folder)|Where the avatar is saved. The default is `Assets/AssembledAvatars`.|
+|Modular Avatar 用の素体として出力 (Output as a body for Modular Avatar)|Normally leave this off. Turn it on to make a body for the [Modular Avatar Workflow](advanced/modular_avatar.md).|
+|パーツのメッシュを結合する (Combine part meshes)|Normally leave this on. Turn it off to keep each part as a separate mesh.|
+|衣装で隠れる部分を透明にする(アルファ合成) (Hide areas covered by outfits)|Normally leave this on. Turn it off to keep the body and inner clothing fully visible under outfits.|
+
+:::tip
+
+To try it right away, you can use the sample save data included in the package.
+
+- Wolf: `Assets/Lugharian/Base_Wolf/SaveData`
+- BigCat: `Assets/Lugharian/Base_BigCat/SaveData`
+
+:::
+
+#### If Assembly Fails
+
+The reason is shown in the window.
+
+|Cause|What to do|
+|---|---|
+|Required assets are missing|Import the packages for the base, outfits, and parts used in the save data.|
+|The output already exists|Change the output name, or delete the previous output folder.|
+|The save data format is old|Save it again in the app. Save data made in Unity with v1.7 or earlier cannot be used.|
+
+### Uploading to VRChat
+
+1. Choose `File` > `New Scene` and create a **new scene** with the `Basic (Built-in)` template.
+2. Place the assembled avatar prefab in the scene.
+3. Open `VRChat SDK` > `Show Control Panel` and sign in with your VRChat account.
+4. In the `Builder` tab, set the avatar name and other details, then upload it.
+
+![Scene template](img/image7.png)
+
+### Want to Make Your Avatar Public?
+
+This avatar can be made Public on VRChat under the following conditions:
+
+- Add the included shop information gimmick
+- Contact the creator ([@kurotori4423](https://x.com/kurotori4423)) with the Blueprint ID of the avatar you want to make Public
+
+The shop information gimmick is a prefab in `Assets/Lugharian/Gimmick_ShopInfo`. Before uploading, add `OpenShopInfo` for Wolf or `OpenShopInfo_Bigcat` for BigCat directly under the avatar in the scene.
+
+## Read Next
+
+- Add markings with your own images: [Extra Textures](advanced/textures.md)
+- Change outfits in VRChat: [Modular Avatar Workflow](advanced/modular_avatar.md)
+- If you have trouble: [Frequently Asked Questions](faq.md)
+- All app features: [App manual](https://docs-vrmac.kurotori4423.dev/en/)
