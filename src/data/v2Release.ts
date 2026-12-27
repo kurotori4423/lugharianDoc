@@ -21,13 +21,15 @@ export const v2Released = {
   reverseBunny: true,
   /** ビジネススーツセット */
   businessSuit: false,
+  /** ミリタリーレザーセット（v2.0専用） */
+  militaryLeather: true,
   /** NSFWパーツセット */
   nsfw: true,
 };
 
 export type ProductId = keyof typeof v2Released;
 
-const outfits: ProductId[] = ['sportswear', 'bikini', 'jinbei', 'harness', 'reverseBunny', 'businessSuit'];
+const outfits: ProductId[] = ['sportswear', 'bikini', 'jinbei', 'harness', 'reverseBunny', 'businessSuit', 'militaryLeather'];
 
 /** 案内文の出し分けに使う、商品のまとまり。 */
 export const productGroups = {

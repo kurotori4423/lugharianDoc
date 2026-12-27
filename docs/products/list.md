@@ -25,7 +25,10 @@ sidebar_position: 1
 |[ハーネス＋ジョックストラップ](https://kurotori.booth.pm/items/6978953)|対応済み|対応済み|<V2Status of="harness" />|
 |[逆バニー](https://kurotori.booth.pm/items/6565099)|対応済み|対応済み|<V2Status of="reverseBunny" />|
 |[ビジネススーツセット](https://kurotori.booth.pm/items/8840907)|<V2Released of="businessSuit">対応済み</V2Released><V2Pending of="businessSuit">準備中</V2Pending>|<V2Released of="businessSuit">対応済み</V2Released><V2Pending of="businessSuit">準備中</V2Pending>|<V2Status of="businessSuit" />|
+|[ミリタリーレザーセット](https://kurotori.booth.pm/items/9535883)|対応済み|対応済み|<V2Status of="militaryLeather" />|
 |[NSFWパーツセット](https://kurotori.booth.pm/items/6448425)（[解説](nsfw.md)）|対応済み|対応済み（ギミックは確認中）|<V2Status of="nsfw" />|
+
+ミリタリーレザーセットはv2.0専用です。v1.7以前では使えません。Modular Avatar用のプレハブでは、アプリで選んだ色と背中のエンブレムは反映されません。色や柄は、編集用PSDで変えられます。
 
 :::info v2.0用のZIPをお使いください
 

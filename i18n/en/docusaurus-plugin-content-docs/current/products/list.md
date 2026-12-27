@@ -25,7 +25,10 @@ You need one of the base products to use these. The v2.0 versions work with both
 |[Harness + Jockstrap](https://kurotori.booth.pm/items/6978953)|Ready|Ready|<V2Status of="harness" />|
 |[Reverse Bunny](https://kurotori.booth.pm/items/6565099)|Ready|Ready|<V2Status of="reverseBunny" />|
 |[Business Suit Set](https://kurotori.booth.pm/items/8840907)|<V2Released of="businessSuit">Ready</V2Released><V2Pending of="businessSuit">In preparation</V2Pending>|<V2Released of="businessSuit">Ready</V2Released><V2Pending of="businessSuit">In preparation</V2Pending>|<V2Status of="businessSuit" />|
+|[Military Leather Set](https://kurotori.booth.pm/items/9535883)|Ready|Ready|<V2Status of="militaryLeather" />|
 |[NSFW Parts Set](https://kurotori.booth.pm/items/6448425) ([guide](nsfw.md))|Ready|Ready (gimmicks are being checked)|<V2Status of="nsfw" />|
+
+The Military Leather Set is for v2.0 only and does not work with v1.7 or earlier. Its Modular Avatar prefab does not use the colors and back emblem chosen in the app. You can change them with the PSD files for editing.
 
 :::info Use the v2.0 ZIP
 
