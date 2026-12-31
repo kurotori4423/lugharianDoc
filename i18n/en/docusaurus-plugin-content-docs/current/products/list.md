@@ -28,6 +28,8 @@ You need one of the base products to use these. The v2.0 versions work with both
 |[Military Leather Set](https://kurotori.booth.pm/items/9535883)|Ready|Ready|<V2Status of="militaryLeather" />|
 |[NSFW Parts Set](https://kurotori.booth.pm/items/6448425) ([guide](nsfw.md))|Ready|Ready (gimmicks are being checked)|<V2Status of="nsfw" />|
 
+If you add the Business Suit Set with Modular Avatar and the necktie sinks into the vest, turn on `NeckTieMenu` > `InVest` in the Expression Menu.
+
 The Military Leather Set is for v2.0 only and does not work with v1.7 or earlier. Its Modular Avatar prefab does not use the colors and back emblem chosen in the app. You can change them with the PSD files for editing.
 
 :::info Use the v2.0 ZIP

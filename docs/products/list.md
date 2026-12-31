@@ -28,6 +28,8 @@ sidebar_position: 1
 |[ミリタリーレザーセット](https://kurotori.booth.pm/items/9535883)|対応済み|対応済み|<V2Status of="militaryLeather" />|
 |[NSFWパーツセット](https://kurotori.booth.pm/items/6448425)（[解説](nsfw.md)）|対応済み|対応済み（ギミックは確認中）|<V2Status of="nsfw" />|
 
+ビジネススーツセットをModular Avatarで着せて、ネクタイがベストに埋まるときは、Expression Menuの`NeckTieMenu` > `InVest`をオンにしてください。
+
 ミリタリーレザーセットはv2.0専用です。v1.7以前では使えません。Modular Avatar用のプレハブでは、アプリで選んだ色と背中のエンブレムは反映されません。色や柄は、編集用PSDで変えられます。
 
 :::info v2.0用のZIPをお使いください

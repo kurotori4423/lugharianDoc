@@ -20,7 +20,7 @@ export const v2Released = {
   /** 逆バニー */
   reverseBunny: true,
   /** ビジネススーツセット */
-  businessSuit: false,
+  businessSuit: true,
   /** ミリタリーレザーセット（v2.0専用） */
   militaryLeather: true,
   /** NSFWパーツセット */
